@@ -1,0 +1,13 @@
+[project]
+name = "prompt-engineering"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.25",
+    "langchain-groq>=0.3.2",
+    "langchain-core>=0.3.0",
+    "python-dotenv>=1.0.0",
+    "gradio>=4.0.0",
+    "dspy>=2.5.0",
+    "pdbpp>=0.10.3",
+]
